@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تواصل معنا - النجّار الملكي</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Tahoma, sans-serif; background: #0f0f0f; color: #fff; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    .header { background: #000; border-bottom: 2px solid #b08d57; }
+    .header .container { width: 90%; max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+    .logo { color: #b08d57; font-size: 28px; font-weight: bold; }
+    .header nav a { margin-right: 20px; font-weight: bold; transition: 0.3s; }
+    .header nav a:hover { color: #d4b073; }
+
+    .contact-hero { height: 50vh; background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover no-repeat; position: relative; }
+    .contact-hero .overlay { background: rgba(0,0,0,0.6); height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: #b08d57; padding: 0 20px; }
+    .contact-hero h2 { font-size: 42px; margin-bottom: 10px; }
+    .contact-hero p { font-size: 18px; max-width: 700px; }
+
+    .contact { padding: 60px 20px; width: 90%; max-width: 1200px; margin: auto; }
+    .contact-wrapper { display: flex; flex-wrap: wrap; gap: 50px; justify-content: center; }
+
+    .contact-form.luxury { flex: 1 1 400px; background: #1a1a1a; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 18px; }
+    .contact-form input, .contact-form textarea { width: 100%; padding: 16px 18px; border: none; border-radius: 12px; background: #111; color: #fff; font-size: 15px; transition: 0.4s; }
+    .contact-form input::placeholder, .contact-form textarea::placeholder { color: #b08d57; }
+    .contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #b08d57; background: #1c1c1c; }
+    .contact-form textarea { min-height: 120px; resize: none; }
+    .contact-form button { padding: 16px; border: none; border-radius: 12px; background: #b08d57; color: #000; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+    .contact-form button:hover { background: #d4b073; transform: scale(1.05); }
+
+    .contact-info { flex: 1 1 300px; display: flex; flex-direction: column; gap: 25px; justify-content: center; }
+    .info-item { display: flex; align-items: center; gap: 15px; font-size: 16px; color: #b08d57; transition: 0.4s; }
+    .info-item img { width: 30px; height: 30px; transition: 0.6s; }
+    .info-item:hover img { transform: rotate(360deg); }
+
+    .map-container { margin-top: 50px; border-radius: 15px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.6); }
+    .map-container iframe { width: 100%; height: 400px; border: 0; }
+
+    .footer { background: #000; border-top: 2px solid #b08d57; text-align: center; padding: 20px; margin-top: 50px; font-size: 14px; }
+
+    .contact-fixed { position: fixed; bottom: 25px; left: 25px; display: flex; flex-direction: column; gap: 18px; z-index: 999; }
+    .icon-circle { width: 70px; height: 70px; background: #000; border: 2px solid #b08d57; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: 0.4s; box-shadow: 0 6px 15px rgba(0,0,0,0.5); }
+    .icon-circle img { width: 28px; transition: 0.6s; }
+    .icon-circle:hover img { transform: rotate(360deg); }
+    .icon-circle:hover { transform: translateY(-4px); }
+    .whatsapp { border-color: #25D366; }
+    .call { background: #5a3e2b; border-color: #b08d57; filter: none; }
+
+    @media(max-width: 900px){ .contact-wrapper { flex-direction: column; gap: 40px; } }
+
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <h1 class="logo">النجّار الملكي</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </div>
+</header>
+
+<section class="contact-hero">
+  <div class="overlay">
+    <h2>تواصل معنا الآن</h2>
+    <p>اطلب تصميمك الخاص أو استفسر عن خدماتنا الفاخرة</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="contact-wrapper">
+
+    <form class="contact-form luxury" id="whatsappForm">
+      <input type="text" name="name" placeholder="الاسم" required>
+      <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+      <input type="email" name="email" placeholder="البريد الإلكتروني">
+      <textarea name="message" placeholder="اكتب طلبك أو استفسارك" required></textarea>
+      <button type="submit">إرسال الطلب</button>
+    </form>
+
+<div class="contact-info">
+  <div class="info-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Call">
+    <p>الهاتف: 01121222423</p>
+  </div>
+  <div class="info-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+    <p>واتساب: 01121222423</p>
+  </div>
+  <div class="info-item">
+    <img src="https://cdn-icons-png.flaticon.com/512/484/484167.png" alt="Location">
+    <p>العنوان: القاهرة</p>
+  </div>
+</div>
+
+<style>
+.contact-info .info-item img {
+  width: 24px;
+  height: 24px;
+}
+
+/* تغيير لون أيقونة الهاتف فقط */
+.contact-info .info-item:nth-child(1) img {
+  filter: invert(38%) sepia(87%) saturate(4417%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+
+/* أيقونة واتساب تبقى زي ما هي */ 
+/* لا نضع أي فلتر */
+
+/* تغيير لون أيقونة العنوان */
+.contact-info .info-item:nth-child(3) img {
+  filter: invert(45%) sepia(98%) saturate(5000%) hue-rotate(10deg) brightness(90%) contrast(95%);
+}
+</style>
+
+
+  </div>
+
+  <div class="map-container">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.460255528023!2d31.2010918151155!3d30.062633981880284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145841c187b8b1eb%3A0xa2b5768b745bda18!2sCairo%2C%20Egypt!5e0!3m2!1sen!2s!4v1685453422345!5m2!1sen!2s" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+</section>
+
+<div class="contact-fixed">
+  <a href="https://wa.me/201121222423" target="_blank" class="icon-circle whatsapp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+  </a>
+  <a href="tel:01121222423" class="icon-circle call">
+    <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Call">
+  </a>
+</div>
+
+<footer class="footer">
+  <p>© 2026 النجّار الملكي – صناعة يدوية فاخرة</p>
+</footer>
+
+<script>
+document.getElementById("whatsappForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let name = this.name.value;
+  let phone = this.phone.value;
+  let email = this.email.value;
+  let message = this.message.value;
+  let whatsappNumber = "201121222423";
+  let text = "الاسم: " + name + "%0A" +
+             "رقم الهاتف: " + phone + "%0A" +
+             "البريد الإلكتروني: " + email + "%0A" +
+             "الرسالة:%0A" + message;
+  window.open("https://wa.me/" + whatsappNumber + "?text=" + text, "_blank");
+});
+</script>
+
+</body>
+</html>

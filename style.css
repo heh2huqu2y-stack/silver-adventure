@@ -1,0 +1,311 @@
+/* ======== إعدادات عامة ======== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma;
+  background: #0a0a0a; /* أسود فاخر */
+  color: #fff; /* نص أبيض */
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ======== الهيدر ======== */
+.header {
+  background: #000;
+  border-bottom: 1px solid #b08d57;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  color: #b08d57; /* ذهبي */
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.header a {
+  color: #fff;
+  margin-inline-start: 20px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.header a:hover {
+  color: #b08d57;
+}
+
+/* ======== القسم الرئيسي (Hero) ======== */
+.hero {
+  height: 80vh;
+  background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.65);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.overlay h2 {
+  font-size: 42px;
+  color: #b08d57; /* ذهبي */
+  line-height: 1.2;
+}
+
+.overlay p {
+  font-size: 18px;
+  max-width: 600px;
+  color: #fff;
+}
+
+/* ======== العناوين ======== */
+.section-title {
+  text-align: center;
+  margin: 80px 0 40px;
+  color: #b08d57; /* ذهبي */
+  font-size: 32px;
+}
+
+/* ======== البطاقات (خدمات ومنتجات) ======== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 80px;
+  align-items: stretch;
+}
+
+.card {
+  background: #111; /* أسود داكن */
+  border: 1px solid #2a2a2a;
+  padding: 30px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #b08d57; /* ذهبي */
+}
+
+.card h3 {
+  color: #b08d57;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #fff;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* ======== فريق العمل ======== */
+.team .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 80px;
+}
+
+.team .card {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.team .card:hover {
+  transform: translateY(-8px);
+  border-color: #b08d57;
+}
+
+.team .card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 2px solid #b08d57;
+}
+
+.team .card h3 {
+  color: #b08d57;
+  margin-bottom: 8px;
+}
+
+/* ======== مراجعات العملاء ======== */
+.client-review {
+  background: #000; /* خلفية سوداء ثابتة */
+  color: #d4a373; /* نص ذهبي / بني */
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  text-align: right;
+  direction: rtl;
+  border: 2px solid #1a1a1a; /* حد أسود خفيف */
+  transition: color 0.3s, border-color 0.3s; /* تأثير hover للنصوص والحد */
+}
+
+.client-review:hover {
+  color: #b08d57; /* النص يصبح ذهبي عند hover */
+  border-color: #b08d57; /* الحد يصبح ذهبي عند hover */
+}
+
+/* صور المراجعات ثابتة بدون حركة */
+.client-review .review-images {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.client-review .review-images img {
+  width: 100px;
+  border-radius: 10px;
+  border: 2px solid #d4a373; /* حد ذهبي ثابت */
+  transition: border-color 0.3s; /* فقط تغيير الحد عند hover */
+}
+
+.client-review:hover .review-images img {
+  border-color: #b08d57; /* حدود الصور ذهبية عند hover */
+  /* لا تكبير أو حركة */
+}
+
+/* اسم العميل */
+.client-review .client-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: flex-end;
+}
+
+.client-review .client-name .client-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #d4a373;
+  transition: border-color 0.3s;
+}
+
+.client-review:hover .client-name .client-image {
+  border-color: #b08d57; /* حدود صورة العميل ذهبية عند hover */
+}
+
+/* ======== نموذج الاتصال ======== */
+.contact-form.luxury {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  background: #111;
+  border: 1px solid #333;
+  padding: 14px;
+  color: #fff;
+}
+
+button {
+  background: #b08d57;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #000;
+}
+
+button:hover {
+  background: #d4b073;
+}
+
+/* ======== الفوتر ======== */
+.footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #b08d57;
+  color: #fff;
+}
+
+/* ======== أيقونات التواصل ======== */
+.contact-fixed {
+  position: fixed;
+  bottom: 25px;
+  left: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 999;
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: #111;
+  border: 2px solid #b08d57;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.4s;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+.icon-circle img {
+  width: 28px;
+  transition: 0.6s;
+}
+
+.icon-circle span {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #b08d57;
+}
+
+.icon-circle:hover img {
+  transform: rotate(360deg);
+}
+
+.icon-circle:hover {
+  background: #1a1a1a;
+  transform: translateY(-4px);
+}
+
+.whatsapp {
+  border-color: #25D366;
+}
+
+.whatsapp span {
+  color: #25D366;
+}
+
+.call {
+  border-color: #b08d57;
+}
